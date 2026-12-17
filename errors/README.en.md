@@ -4,7 +4,7 @@
 
 Every error message in Lawh comes with a code, such as "Error code: L-101". Find the code here and try the suggested fix.
 
-If that doesn't solve it, send us:
+If that doesn't solve it, [open an issue](https://github.com/Robin-DVL/Lawh/issues/new/choose) with:
 1. **The code**.
 2. **The name of the file** that had the problem (if there was one).
 3. **The log file**, if you can: paste this path into the File Explorer address bar and press Enter:
