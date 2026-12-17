@@ -3,9 +3,9 @@
   <img src="images/lawh-banner-dark.png" width="100%" alt="لوح: عارض ملفات PDF وPowerPoint للعرض أمام الطلاب والجمهور">
 </picture>
 
-<div dir="rtl">
+<p align="center">🇸🇦 <b>العربية</b> • 🇺🇸 <a href="README.en.md">English</a></p>
 
-**العربية** | [English](README.en.md)
+<div dir="rtl">
 
 ### [تنزيل لوح 1.0.11](installer/Lawh-Setup-1.0.11.exe?raw=true)
 

@@ -3,7 +3,7 @@
   <img src="images/lawh-banner-dark.png" width="100%" alt="Lawh: a PDF and PowerPoint viewer for presenting to students and audiences">
 </picture>
 
-[العربية](README.md) | **English**
+<p align="center">🇸🇦 <a href="README.md">العربية</a> • 🇺🇸 <b>English</b></p>
 
 ### [Download Lawh 1.0.11](installer/Lawh-Setup-1.0.11.exe?raw=true)
 
