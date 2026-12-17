@@ -93,7 +93,7 @@ From Settings inside Lawh, click "Uninstall Lawh…", or use Windows Settings �
 
 ## 🛠️ If you get an error
 
-Every error message in Lawh comes with a code, such as `L-101`. The [error codes page](errors/README.en.md) explains each code and how to fix it. If that doesn't solve it, open an issue in [Issues](https://github.com/Robin-DVL/Lawh/issues) with the code and the file name, and attach the log file `lawh.log` if you can (its location is on the same page). You can write in English.
+Every error message in Lawh comes with a code, such as `L-101`. The [error codes page](errors/README.en.md) explains each code and how to fix it. If that doesn't solve it, [open an issue](https://github.com/Robin-DVL/Lawh/issues/new/choose) and choose "Report a problem". The form asks for the code, your version and what happened, and explains how to attach the log file.
 
 ## 🔒 Security
 

@@ -1,0 +1,94 @@
+name: 🇺🇸 Report a problem
+description: You got an error or something didn't work right in Lawh
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Before you go on, check the [error codes page](https://github.com/Robin-DVL/Lawh/blob/main/errors/README.en.md); the fix for your problem may already be there.
+
+        The more detail you give, the faster I can find the cause.
+
+  - type: input
+    id: version
+    attributes:
+      label: Lawh version
+      description: You'll find it in the bottom right corner of the window, or in Settings.
+      placeholder: "1.0.11"
+    validations:
+      required: true
+
+  - type: input
+    id: code
+    attributes:
+      label: Error code
+      description: If an error message showed a code like L-101, write it here. If there was no code, leave it empty.
+      placeholder: "L-101"
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you were doing when the problem happened, and what you saw. If you have a screenshot, drag it here.
+      placeholder: "Example: I opened a folder with 10 PowerPoint files, and one of them showed an error and didn't open."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I reproduce it?
+      description: The steps that lead to the problem, if you know them.
+      placeholder: |
+        1. Opened Lawh
+        2. Picked the folder
+        3. Clicked the third file
+
+  - type: dropdown
+    id: filetype
+    attributes:
+      label: File type
+      options:
+        - PowerPoint, newer format (pptx)
+        - PowerPoint, older format (ppt)
+        - PDF
+        - Not related to a specific file
+    validations:
+      required: true
+
+  - type: dropdown
+    id: converter
+    attributes:
+      label: Which program converts PowerPoint files on your PC?
+      description: If the problem is with a PDF file, choose "I don't know".
+      options:
+        - Microsoft PowerPoint
+        - LibreOffice
+        - Neither
+        - I don't know
+    validations:
+      required: true
+
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options:
+        - Windows 11
+        - Windows 10
+        - I don't know
+
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file (lawh.log)
+      description: |
+        If you can: paste this path into the File Explorer address bar and press Enter, then drag the lawh.log file here.
+        `%LOCALAPPDATA%\Lawh`
+        The log only has the names of the files you opened and the error details, and none of the contents of your files.
+
+  - type: markdown
+    attributes:
+      value: |
+        **Note:** issues here are public and anyone can read them. Don't attach students' presentations or any file with private information, and don't post your phone number or email.
