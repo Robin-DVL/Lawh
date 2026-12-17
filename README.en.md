@@ -113,6 +113,6 @@ Lawh was built with the help of AI, using Claude by Anthropic, under my supervis
 
 ## 📄 License
 
-Lawh is free, and its source code is not published. All rights reserved.
+Lawh is free, and its source code is not published. All rights reserved, which doesn't limit any right the licenses of the libraries it uses give you. For example, the LGPL lets you modify and replace the Qt libraries, and reverse engineer Lawh as far as needed to debug those modifications.
 
 Lawh uses open source libraries, mainly Qt for Python (PySide6) under the LGPL-3.0 license, and PDFium to display PDF files. Their names, licenses and source code links are in `THIRD_PARTY_NOTICES.txt` and the `licenses` folder inside the program folder after installing. The Qt libraries are separate DLL files in the `_internal` folder, and you can replace them with a compatible build of your own.
