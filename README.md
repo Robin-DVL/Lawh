@@ -5,6 +5,8 @@
 
 <div dir="rtl">
 
+**العربية** | [English](README.en.md)
+
 ### [تنزيل لوح 1.0.11](installer/Lawh-Setup-1.0.11.exe?raw=true)
 
 ويندوز 10 و11 (64 بت)، 21.4 ميغا. [بصمة الملف SHA-256](installer/Lawh-Setup-1.0.11.exe.sha256)، و[الإصدارات السابقة وسجل التغييرات](update).
