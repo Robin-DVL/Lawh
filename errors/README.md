@@ -1,3 +1,5 @@
+<p align="center">🇸🇦 <b>العربية</b> • 🇺🇸 <a href="README.en.md">English</a></p>
+
 <div dir="rtl">
 
 # رموز الأخطاء وحلولها
