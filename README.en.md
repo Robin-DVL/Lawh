@@ -5,7 +5,7 @@
 
 <p align="center">🇸🇦 <a href="README.md">العربية</a> • 🇺🇸 <b>English</b></p>
 
-### [Download Lawh 1.0.11](installer/Lawh-Setup-1.0.11.exe?raw=true)
+### ⬇️ [Download Lawh 1.0.11](installer/Lawh-Setup-1.0.11.exe?raw=true)
 
 Windows 10 and 11 (64-bit), 21.4 MB. [SHA-256 checksum](installer/Lawh-Setup-1.0.11.exe.sha256), and [earlier versions and changelog](update) (in Arabic).
 
@@ -15,7 +15,7 @@ Lawh (لوح, Arabic for "board") is a small Windows app for presenting PDF and 
   <img src="images/app-light-en.png" width="100%" alt="Lawh in English with the light theme: the file list, the current slide in the middle, and slide thumbnails on the side">
 </p>
 
-## What it does
+## ✨ What it does
 
 Lawh opens `.pdf`, `.pptx` and `.ppt` files from the same folder and lists them by name, with a number and a file type badge for each one. It converts PowerPoint files once in the background and keeps the result, so they open straight away next time. Macros inside PowerPoint files never run.
 
@@ -33,13 +33,13 @@ The interface comes in Arabic and English, with a dark or light theme.
 </tr>
 </table>
 
-## Requirements
+## 🧰 Requirements
 
 PDF files work on any Windows PC with nothing else installed.
 
 Lawh converts PowerPoint files before presenting them, so it needs Microsoft PowerPoint installed and activated. If you don't have PowerPoint, the free [LibreOffice](https://www.libreoffice.org/download/download/) is enough, but PowerPoint is faster and the slides look closer to the original.
 
-## Installing
+## 📦 Installing
 
 **1. Download the file** from the link above. It's called `Lawh-Setup-1.0.11.exe`. If your browser says the file isn't commonly downloaded, choose Keep.
 
@@ -67,15 +67,15 @@ Lawh converts PowerPoint files before presenting them, so it needs Microsoft Pow
 
 **4. Open Lawh** from the Start menu or the shortcut, and pick the folder with your files.
 
-## Updating
+## 🔄 Updating
 
 Download the new version from here. Then, in Lawh, open Settings, click "Update from file…" and choose the file. Lawh checks that the file is signed by me before installing it, and refuses any file that has been modified or is older than your copy. Your settings stay as they are.
 
-## Uninstalling
+## 🗑️ Uninstalling
 
 From Settings inside Lawh, click "Uninstall Lawh…", or use Windows Settings → Apps. Your files and presentations are not deleted.
 
-## Keyboard shortcuts
+## ⌨️ Keyboard shortcuts
 
 | Shortcut | What it does |
 |---|---|
@@ -91,11 +91,11 @@ From Settings inside Lawh, click "Uninstall Lawh…", or use Windows Settings �
 | <kbd>Ctrl</kbd> + <kbd>F</kbd> | Search files |
 | <kbd>Ctrl</kbd> + <kbd>,</kbd> | Settings |
 
-## If you get an error
+## 🛠️ If you get an error
 
 Every error message in Lawh comes with a code, such as `L-101`. The [error codes page](errors) (in Arabic) explains each code and how to fix it. If that doesn't solve it, open an issue in [Issues](https://github.com/Robin-DVL/Lawh/issues) with the code and the file name, and attach the log file `lawh.log` if you can (its location is on the same page). You can write in English.
 
-## Security
+## 🔒 Security
 
 Only download Lawh from this page. A copy from anywhere else could have been modified.
 
@@ -107,11 +107,11 @@ Every official installer carries my digital signature, and Lawh checks it when u
 Get-FileHash .\Lawh-Setup-1.0.11.exe -Algorithm SHA256
 ```
 
-## How Lawh was built
+## 🤖 How Lawh was built
 
 Lawh was built with the help of AI, using Claude by Anthropic, under my supervision. I decide what goes in, and I review and test every change before a version is released.
 
-## License
+## 📄 License
 
 Lawh is free, and its source code is not published. All rights reserved.
 
