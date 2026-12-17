@@ -7,7 +7,7 @@
 
 ### ⬇️ [Download Lawh 1.0.11](installer/Lawh-Setup-1.0.11.exe?raw=true)
 
-Windows 10 and 11 (64-bit), 21.4 MB. [SHA-256 checksum](installer/Lawh-Setup-1.0.11.exe.sha256), and [earlier versions and changelog](update) (in Arabic).
+Windows 10 and 11 (64-bit), 21.4 MB. [SHA-256 checksum](installer/Lawh-Setup-1.0.11.exe.sha256), and [earlier versions and changelog](update/README.en.md).
 
 Lawh (لوح, Arabic for "board") is a small Windows app for presenting PDF and PowerPoint files from one folder. It's meant for anyone who teaches or presents from several files in the same session. You open the folder once, the files show up on one side and the slides on the other, and you press <kbd>F5</kbd> to present.
 
@@ -93,7 +93,7 @@ From Settings inside Lawh, click "Uninstall Lawh…", or use Windows Settings �
 
 ## 🛠️ If you get an error
 
-Every error message in Lawh comes with a code, such as `L-101`. The [error codes page](errors) (in Arabic) explains each code and how to fix it. If that doesn't solve it, open an issue in [Issues](https://github.com/Robin-DVL/Lawh/issues) with the code and the file name, and attach the log file `lawh.log` if you can (its location is on the same page). You can write in English.
+Every error message in Lawh comes with a code, such as `L-101`. The [error codes page](errors/README.en.md) explains each code and how to fix it. If that doesn't solve it, open an issue in [Issues](https://github.com/Robin-DVL/Lawh/issues) with the code and the file name, and attach the log file `lawh.log` if you can (its location is on the same page). You can write in English.
 
 ## 🔒 Security
 
