@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: رموز الأخطاء وحلولها
+    url: https://github.com/Robin-DVL/Lawh/tree/main/errors
+    about: شرح كل رمز خطأ وطريقة حله، شوفه قبل ما تفتح بلاغ
+  - name: Error codes and fixes
+    url: https://github.com/Robin-DVL/Lawh/blob/main/errors/README.en.md
+    about: What each error code means and how to fix it; check it before opening an issue

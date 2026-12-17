@@ -1,0 +1,94 @@
+name: 🇸🇦 بلاغ عن مشكلة
+description: صار عندك خطأ أو شي ما اشتغل صح في لوح
+title: "[مشكلة] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        شكراً إنك تبلّغ. قبل ما تكمل، شوف [صفحة رموز الأخطاء](https://github.com/Robin-DVL/Lawh/tree/main/errors)، يمكن حل مشكلتك مكتوب هناك.
+
+        كل ما كتبت تفاصيل أكثر، أقدر أعرف السبب أسرع.
+
+  - type: input
+    id: version
+    attributes:
+      label: رقم إصدار لوح
+      description: تلقاه تحت يمين الشاشة، أو في الإعدادات.
+      placeholder: "1.0.11"
+    validations:
+      required: true
+
+  - type: input
+    id: code
+    attributes:
+      label: رمز الخطأ
+      description: لو طلعت رسالة خطأ معها رمز مثل L-101 اكتبه هنا. ولو ما طلع رمز، اتركه فاضي.
+      placeholder: "L-101"
+
+  - type: textarea
+    id: what
+    attributes:
+      label: وش صار؟
+      description: وش كنت تسوي لما صارت المشكلة، ووش طلع لك. لو عندك صورة للشاشة، اسحبها هنا.
+      placeholder: "مثال: فتحت مجلد فيه 10 ملفات بوربوينت، واحد منها طلع عليه خطأ وما انفتح."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: كيف أكرر المشكلة؟
+      description: الخطوات اللي توصّل للمشكلة لو تعرفها، خطوة بخطوة.
+      placeholder: |
+        1. فتحت لوح
+        2. اخترت المجلد
+        3. ضغطت على الملف الثالث
+
+  - type: dropdown
+    id: filetype
+    attributes:
+      label: نوع الملف
+      options:
+        - بوربوينت جديد (pptx)
+        - بوربوينت قديم (ppt)
+        - PDF
+        - المشكلة ما لها علاقة بملف معيّن
+    validations:
+      required: true
+
+  - type: dropdown
+    id: converter
+    attributes:
+      label: وش البرنامج اللي يحوّل البوربوينت عندك؟
+      description: لو المشكلة في ملف PDF، اختر «ما أعرف».
+      options:
+        - Microsoft PowerPoint
+        - LibreOffice
+        - ولا واحد منهم
+        - ما أعرف
+    validations:
+      required: true
+
+  - type: dropdown
+    id: windows
+    attributes:
+      label: نسخة ويندوز
+      options:
+        - Windows 11
+        - Windows 10
+        - ما أعرف
+
+  - type: textarea
+    id: log
+    attributes:
+      label: ملف السجل lawh.log
+      description: |
+        لو تقدر: انسخ هذا المسار في شريط العنوان في مستكشف الملفات واضغط Enter، وبعدها اسحب الملف lawh.log هنا.
+        `%LOCALAPPDATA%\Lawh`
+        السجل فيه أسماء الملفات اللي فتحتها وتفاصيل الأخطاء بس، وما فيه محتوى ملفاتك.
+
+  - type: markdown
+    attributes:
+      value: |
+        **تنبيه:** البلاغات هنا عامة ويشوفها أي أحد. لا ترفق عروض الطلاب أو أي ملف فيه معلومات خاصة، ولا تكتب رقم جوالك أو إيميلك.
