@@ -49,6 +49,7 @@ Lawh converts PowerPoint files before presenting them, so it needs Microsoft Pow
 
 - **PowerPoint slides are shown as still pages.** Animations, transitions, video and audio don't play in Lawh. If your presentation depends on them, present it from PowerPoint itself.
 - **University and school computers** often block any program the IT department hasn't approved, and Lawh may be blocked there. Try it on the classroom computer before the day you present, use your own laptop, or ask IT to allow it. Keep a PDF copy of your slides with you as a backup.
+- **Lawh sorts files by name and doesn't know your presentation schedule.** If you need a certain order, put a number at the start of each file name, like `01 Ahmed` and `02 Sara`. While presenting, you can also press <kbd>Tab</kbd> and pick any file, whatever the order.
 - **Password-protected files** don't open in Lawh.
 
 ## 📦 Installing
