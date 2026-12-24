@@ -4,12 +4,14 @@
 
 # التحديثات
 
-آخر إصدار هو **1.0.11**. كل الإصدارات من 1.0.10 وفوق موجودة هنا للتنزيل، وكل واحد في مجلد باسم رقمه. الإصدارات قبل 1.0.10 ما عادت متوفرة، وسجل تغييراتها باقي تحت للمعلومية.
+آخر إصدار هو **1.0.11**. كل الإصدارات من 1.0.10 وفوق موجودة للتنزيل من الجدول تحت أو من [صفحة Releases](https://github.com/Robin-DVL/Lawh/releases). الإصدارات قبل 1.0.10 ما عادت متوفرة، وسجل تغييراتها باقي تحت للمعلومية.
 
 | الإصدار | التاريخ | الحجم | التنزيل |
 |---|---|---|---|
-| **1.0.11** | 2026-12-17 | 21.4 ميغا | [Lawh-Setup-1.0.11.exe](1.0.11/Lawh-Setup-1.0.11.exe?raw=true)، و[البصمة](1.0.11/Lawh-Setup-1.0.11.exe.sha256) |
-| 1.0.10 | 2026-12-15 | 21.4 ميغا | [Lawh-Setup-1.0.10.exe](1.0.10/Lawh-Setup-1.0.10.exe?raw=true)، و[البصمة](1.0.10/Lawh-Setup-1.0.10.exe.sha256) |
+| **1.0.11** | 2026-12-17 | 21.4 ميغا | [Lawh-Setup-1.0.11.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe.sha256) |
+| 1.0.10 | 2026-12-15 | 21.4 ميغا | [Lawh-Setup-1.0.10.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.10/Lawh-Setup-1.0.10.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.10/Lawh-Setup-1.0.10.exe.sha256) |
+
+> **⚠️ تنويه:** في 1.0.11 وكل اللي قبله، لوح ممكن يقفل ملف مفتوح عندك في PowerPoint ويضيع التعديل اللي ما حفظته. لين ينزل 1.0.12، احفظ ملفك واقفله في PowerPoint قبل ما تفتح مجلده في لوح.
 
 ## طريقة التحديث
 

@@ -5,9 +5,15 @@
 
 <p align="center">🇸🇦 <a href="README.md">العربية</a> • 🇺🇸 <b>English</b></p>
 
-### ⬇️ [Download Lawh 1.0.11](installer/Lawh-Setup-1.0.11.exe?raw=true)
+### ⬇️ [Download Lawh 1.0.11](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe)
 
-Windows 10 and 11 (64-bit), 21.4 MB. [SHA-256 checksum](installer/Lawh-Setup-1.0.11.exe.sha256), and [earlier versions and changelog](update/README.en.md).
+Windows 10 and 11 (64-bit), 21.4 MB. [SHA-256 checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe.sha256), and [earlier versions and changelog](update/README.en.md).
+
+> **⚠️ Important notice for 1.0.11 and every earlier version**
+>
+> If a PowerPoint file is open with unsaved changes and you open its folder in Lawh, Lawh may close the file in PowerPoint and the changes are lost without asking you.
+>
+> **Until 1.0.12 is out:** save and close your file in PowerPoint before opening its folder in Lawh. Saved files are not affected. The fix is ready and being tested.
 
 Lawh (لوح, Arabic for "board") is a small Windows app for presenting PDF and PowerPoint files from one folder. It's meant for anyone who teaches or presents from several files in the same session. You open the folder once, the files show up on one side and the slides on the other, and you press <kbd>F5</kbd> to present.
 
@@ -39,6 +45,12 @@ PDF files work on any Windows PC with nothing else installed.
 
 Lawh converts PowerPoint files before presenting them, so it needs Microsoft PowerPoint installed and activated. If you don't have PowerPoint, the free [LibreOffice](https://www.libreoffice.org/download/download/) is enough, but PowerPoint is faster and the slides look closer to the original.
 
+## 📌 Before you download
+
+- **PowerPoint slides are shown as still pages.** Animations, transitions, video and audio don't play in Lawh. If your presentation depends on them, present it from PowerPoint itself.
+- **University and school computers** often block any program the IT department hasn't approved, and Lawh may be blocked there. Try it on the classroom computer before the day you present, use your own laptop, or ask IT to allow it. Keep a PDF copy of your slides with you as a backup.
+- **Password-protected files** don't open in Lawh.
+
 ## 📦 Installing
 
 **1. Download the file** from the link above. It's called `Lawh-Setup-1.0.11.exe`. If your browser says the file isn't commonly downloaded, choose Keep.
@@ -69,7 +81,9 @@ Lawh converts PowerPoint files before presenting them, so it needs Microsoft Pow
 
 ## 🔄 Updating
 
-Download the new version from here. Then, in Lawh, open Settings, click "Update from file…" and choose the file. Lawh checks that the file is signed by me before installing it, and refuses any file that has been modified or is older than your copy. Your settings stay as they are.
+Lawh doesn't connect to the internet, so it can't tell you when a new version is out. Check this page from time to time, or if you have a GitHub account, click **Watch → Custom → Releases** at the top to get a notification for each release.
+
+To update, download the new version from here. Then, in Lawh, open Settings, click "Update from file…" and choose the file. Lawh checks that the file is signed by me before installing it, and refuses any file that has been modified or is older than your copy. Your settings stay as they are.
 
 ## 🗑️ Uninstalling
 
@@ -99,12 +113,20 @@ Every error message in Lawh comes with a code, such as `L-101`. The [error codes
 
 Only download Lawh from this page. A copy from anywhere else could have been modified.
 
-Every official installer carries my digital signature, and Lawh checks it when updating. The app doesn't send anything from your computer anywhere, and your files and settings stay on your PC.
+Every official installer carries my digital signature, and Lawh checks it when updating. That protects updates, but it doesn't prove anything the first time you install, because Windows doesn't recognize this signature.
 
-**Checking the file (optional):** if you got the installer from somewhere other than this page, like a USB stick or a group chat, and want to make sure it's the original, compare its checksum. Run this command in PowerShell in the folder that has the file. The result must match the value in the [checksum file](installer/Lawh-Setup-1.0.11.exe.sha256). Upper and lower case don't matter, but if any letter or digit differs, don't run the file.
+The app doesn't send anything from your computer anywhere, and your files and settings stay on your PC. Since the source code isn't published, you can check this yourself: open Resource Monitor in Windows, go to the Network tab while Lawh is running, and you won't find `Lawh.exe` among the programs using the network.
+
+**Checking the file (optional):** if you got the installer from somewhere other than this page, like a USB stick or a group chat, and want to make sure it's the original, compare its checksum. Run this command in PowerShell in the folder that has the file. The result must match the value under the command. Upper and lower case don't matter, but if any letter or digit differs, don't run the file.
 
 ```powershell
 Get-FileHash .\Lawh-Setup-1.0.11.exe -Algorithm SHA256
+```
+
+Checksum for 1.0.11:
+
+```text
+c0cd49ae10d7fd9e216ba55d6364cb1cba2fdd58b739c7f36a344e3ab3270b54
 ```
 
 ## 🤖 How Lawh was built

@@ -2,12 +2,14 @@
 
 # Updates
 
-The latest version is **1.0.11**. Every version from 1.0.10 on is available to download here, each in a folder named after its number. Versions before 1.0.10 are no longer available, but their changelog is kept below for reference.
+The latest version is **1.0.11**. Every version from 1.0.10 on is available to download from the table below or the [Releases page](https://github.com/Robin-DVL/Lawh/releases). Versions before 1.0.10 are no longer available, but their changelog is kept below for reference.
 
 | Version | Date | Size | Download |
 |---|---|---|---|
-| **1.0.11** | 2026-12-17 | 21.4 MB | [Lawh-Setup-1.0.11.exe](1.0.11/Lawh-Setup-1.0.11.exe?raw=true), [checksum](1.0.11/Lawh-Setup-1.0.11.exe.sha256) |
-| 1.0.10 | 2026-12-15 | 21.4 MB | [Lawh-Setup-1.0.10.exe](1.0.10/Lawh-Setup-1.0.10.exe?raw=true), [checksum](1.0.10/Lawh-Setup-1.0.10.exe.sha256) |
+| **1.0.11** | 2026-12-17 | 21.4 MB | [Lawh-Setup-1.0.11.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe.sha256) |
+| 1.0.10 | 2026-12-15 | 21.4 MB | [Lawh-Setup-1.0.10.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.10/Lawh-Setup-1.0.10.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.10/Lawh-Setup-1.0.10.exe.sha256) |
+
+> **⚠️ Notice:** in 1.0.11 and every earlier version, Lawh may close a file you have open in PowerPoint and lose the changes you haven't saved. Until 1.0.12 is out, save and close your file in PowerPoint before opening its folder in Lawh.
 
 ## How to update
 
