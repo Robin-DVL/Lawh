@@ -2,11 +2,12 @@
 
 # Updates
 
-The latest version is **1.0.13**. Every version from 1.0.10 on is available to download from the table below or the [Releases page](https://github.com/Robin-DVL/Lawh/releases). Versions before 1.0.10 are no longer available, but their changelog is kept below for reference.
+The latest version is **1.1.0**. Every version from 1.0.10 on is available to download from the table below or the [Releases page](https://github.com/Robin-DVL/Lawh/releases). Versions before 1.0.10 are no longer available, but their changelog is kept below for reference.
 
 | Version | Date | Size | Download |
 |---|---|---|---|
-| **1.0.13** | 2026-12-25 | 21.4 MB | [Lawh-Setup-1.0.13.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe.sha256) |
+| **1.1.0** | 2026-12-25 | 21.3 MB | [Lawh-Setup-1.1.0.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.1.0/Lawh-Setup-1.1.0.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.1.0/Lawh-Setup-1.1.0.exe.sha256) |
+| 1.0.13 | 2026-12-25 | 21.4 MB | [Lawh-Setup-1.0.13.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe.sha256) |
 | 1.0.12 | 2026-12-24 | 21.4 MB | [Lawh-Setup-1.0.12.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe.sha256) |
 | 1.0.11 | 2026-12-17 | 21.4 MB | [Lawh-Setup-1.0.11.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe.sha256) |
 | 1.0.10 | 2026-12-15 | 21.4 MB | [Lawh-Setup-1.0.10.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.10/Lawh-Setup-1.0.10.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.10/Lawh-Setup-1.0.10.exe.sha256) |
@@ -21,9 +22,18 @@ The latest version is **1.0.13**. Every version from 1.0.10 on is available to d
 
 You can also run the installer directly. You don't need to remove the old version, and your settings stay as they are.
 
-> **If you have 1.0.0 or 1.0.1:** "Update from file" in those two versions doesn't finish the update. Close Lawh and run `Lawh-Setup-1.0.13.exe` yourself once.
+> **If you have 1.0.0 or 1.0.1:** "Update from file" in those two versions doesn't finish the update. Close Lawh and run `Lawh-Setup-1.1.0.exe` yourself once.
 
 ---
+
+## 1.1.0 · 2026-12-25
+
+**New**
+
+- **Put files in your own order:** drag a file in the list, or move the open file with Alt + ↑↓. Lawh remembers the order for each folder, new files go at the end, and file names don't change. "Sort by name again" removes your order.
+- **PowerPoint files with their animations:** files with animations, transitions or video are marked in the list. Click "Play with animations" or press F6, and the file plays in PowerPoint itself from the same slide, then you come back to Lawh when it ends. It needs PowerPoint installed.
+- Lawh tells you when a new version is out: a message appears, and the settings icon turns gold until you update. Nothing shows while you're presenting in full screen.
+- To know this, it asks GitHub once a day for the latest version number only. It sends nothing about your files and downloads nothing by itself. You can turn it off in **Settings → Tell me when a new version is out**.
 
 ## 1.0.13 · 2026-12-25
 

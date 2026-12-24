@@ -4,11 +4,12 @@
 
 # التحديثات
 
-آخر إصدار هو **1.0.13**. كل الإصدارات من 1.0.10 وفوق موجودة للتنزيل من الجدول تحت أو من [صفحة Releases](https://github.com/Robin-DVL/Lawh/releases). الإصدارات قبل 1.0.10 ما عادت متوفرة، وسجل تغييراتها باقي تحت للمعلومية.
+آخر إصدار هو **1.1.0**. كل الإصدارات من 1.0.10 وفوق موجودة للتنزيل من الجدول تحت أو من [صفحة Releases](https://github.com/Robin-DVL/Lawh/releases). الإصدارات قبل 1.0.10 ما عادت متوفرة، وسجل تغييراتها باقي تحت للمعلومية.
 
 | الإصدار | التاريخ | الحجم | التنزيل |
 |---|---|---|---|
-| **1.0.13** | 2026-12-25 | 21.4 ميغا | [Lawh-Setup-1.0.13.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe.sha256) |
+| **1.1.0** | 2026-12-25 | 21.3 ميغا | [Lawh-Setup-1.1.0.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.1.0/Lawh-Setup-1.1.0.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.1.0/Lawh-Setup-1.1.0.exe.sha256) |
+| 1.0.13 | 2026-12-25 | 21.4 ميغا | [Lawh-Setup-1.0.13.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe.sha256) |
 | 1.0.12 | 2026-12-24 | 21.4 ميغا | [Lawh-Setup-1.0.12.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe.sha256) |
 | 1.0.11 | 2026-12-17 | 21.4 ميغا | [Lawh-Setup-1.0.11.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe.sha256) |
 | 1.0.10 | 2026-12-15 | 21.4 ميغا | [Lawh-Setup-1.0.10.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.10/Lawh-Setup-1.0.10.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.10/Lawh-Setup-1.0.10.exe.sha256) |
@@ -23,9 +24,18 @@
 
 تقدر بعد تشغّل ملف التثبيت مباشرة. ما تحتاج تحذف النسخة القديمة، وإعداداتك تبقى مثل ما هي.
 
-> **لو عندك 1.0.0 أو 1.0.1:** «تحديث من ملف» في هالإصدارين ما يكمّل التحديث. اقفل لوح وشغّل `Lawh-Setup-1.0.13.exe` بنفسك مرة وحدة.
+> **لو عندك 1.0.0 أو 1.0.1:** «تحديث من ملف» في هالإصدارين ما يكمّل التحديث. اقفل لوح وشغّل `Lawh-Setup-1.1.0.exe` بنفسك مرة وحدة.
 
 ---
+
+## الإصدار 1.1.0 · 2026-12-25
+
+**جديد**
+
+- **رتّب الملفات بنفسك:** اسحب الملف في القائمة، أو حرّك الملف المفتوح بـ Alt + ↑↓. لوح يتذكر ترتيب كل مجلد، والملف الجديد ينضاف في الآخر، وأسماء الملفات ما تتغيّر. وزر «ارجع للترتيب بالاسم» يلغي ترتيبك.
+- **عروض PowerPoint بحركاتها:** الملف اللي فيه حركات أو انتقالات أو فيديو تطلع عليه علامة في القائمة. اضغط «اعرضه بالحركات» أو F6، وينعرض في PowerPoint نفسه من نفس الشريحة، ولما يخلص ترجع للوح. يحتاج PowerPoint مثبّت على الجهاز.
+- لوح ينبّهك لو نزل إصدار جديد: تطلع لك رسالة، وتصير أيقونة الإعدادات ذهبية لين تحدّث. ما يطلع شي وأنت تعرض بملء الشاشة.
+- عشان يعرف، يسأل GitHub مرة في اليوم عن رقم آخر إصدار بس. ما يرسل أي شي عن ملفاتك، وما ينزّل شي من نفسه. تقدر تطفيه من **الإعدادات ← نبّهني لو نزل إصدار جديد**.
 
 ## الإصدار 1.0.13 · 2026-12-25
 

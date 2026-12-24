@@ -5,9 +5,9 @@
 
 <p align="center">🇸🇦 <a href="README.md">العربية</a> • 🇺🇸 <b>English</b></p>
 
-### ⬇️ [Download Lawh 1.0.13](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe)
+### ⬇️ [Download Lawh 1.1.0](https://github.com/Robin-DVL/Lawh/releases/download/v1.1.0/Lawh-Setup-1.1.0.exe)
 
-Windows 10 and 11 (64-bit), 21.4 MB. [SHA-256 checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe.sha256), and [earlier versions and changelog](update/README.en.md).
+Windows 10 and 11 (64-bit), 21.3 MB. [SHA-256 checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.1.0/Lawh-Setup-1.1.0.exe.sha256), and [earlier versions and changelog](update/README.en.md).
 
 > **⚠️ Important notice for 1.0.11 and every earlier version**
 >
@@ -47,14 +47,14 @@ Lawh converts PowerPoint files before presenting them, so it needs Microsoft Pow
 
 ## 📌 Before you download
 
-- **PowerPoint slides are shown as still pages.** Animations, transitions, video and audio don't play in Lawh. If your presentation depends on them, present it from PowerPoint itself.
+- **PowerPoint slides are shown inside Lawh as still pages**, without animations or video. Files that have animations are marked, and <kbd>F6</kbd> plays them in PowerPoint itself, then brings you back to Lawh when they end. This needs PowerPoint installed; LibreOffice isn't enough for it.
 - **University and school computers** often block any program the IT department hasn't approved, and Lawh may be blocked there. Try it on the classroom computer before the day you present, use your own laptop, or ask IT to allow it. Keep a PDF copy of your slides with you as a backup.
-- **Lawh sorts files by name and doesn't know your presentation schedule.** If you need a certain order, put a number at the start of each file name, like `01 Ahmed` and `02 Sara`. While presenting, you can also press <kbd>Tab</kbd> and pick any file, whatever the order.
+- **Lawh sorts files by name and doesn't know your presentation schedule.** Drag the files in the list into the order you want before you start, and Lawh remembers it for each folder.
 - **Password-protected files** don't open in Lawh.
 
 ## 📦 Installing
 
-**1. Download the file** from the link above. It's called `Lawh-Setup-1.0.13.exe`. If your browser says the file isn't commonly downloaded, choose Keep.
+**1. Download the file** from the link above. It's called `Lawh-Setup-1.1.0.exe`. If your browser says the file isn't commonly downloaded, choose Keep.
 
 **2. Run it.** The first time, Windows will probably show a "Windows protected your PC" warning. It shows up for any new program without a paid code-signing certificate, and Lawh doesn't have one yet. Click **More info**, then **Run anyway**.
 
@@ -82,7 +82,7 @@ Lawh converts PowerPoint files before presenting them, so it needs Microsoft Pow
 
 ## 🔄 Updating
 
-Lawh doesn't connect to the internet, so it can't tell you when a new version is out. Check this page from time to time, or if you have a GitHub account, click **Watch → Custom → Releases** at the top to get a notification for each release.
+Since 1.1.0, Lawh tells you when a new version is out. Earlier versions don't, so if you have one of them, update it from here. If you have a GitHub account, click **Watch → Custom → Releases** at the top to get a notification for each release.
 
 To update, download the new version from here. Then, in Lawh, open Settings, click "Update from file…" and choose the file. Lawh checks that the file is signed by me before installing it, and refuses any file that has been modified or is older than your copy. Your settings stay as they are.
 
@@ -99,6 +99,8 @@ From Settings inside Lawh, click "Uninstall Lawh…", or use Windows Settings �
 | <kbd>Home</kbd> / <kbd>End</kbd> | First slide / last slide |
 | <kbd>Shift</kbd> + <kbd>↓</kbd> / <kbd>↑</kbd> | Next / previous file, even while presenting |
 | <kbd>Ctrl</kbd> + <kbd>→</kbd> / <kbd>←</kbd> | Next / previous file |
+| <kbd>F6</kbd> | Play the file in PowerPoint with its animations |
+| <kbd>Alt</kbd> + <kbd>↑</kbd> / <kbd>↓</kbd> | Move the open file up or down in the list |
 | <kbd>Tab</kbd> | File list while presenting |
 | <kbd>F5</kbd> or <kbd>F11</kbd> | Present full screen |
 | <kbd>Esc</kbd> | Stop presenting |
@@ -116,18 +118,18 @@ Only download Lawh from this page. A copy from anywhere else could have been mod
 
 Every official installer carries my digital signature, and Lawh checks it when updating. That protects updates, but it doesn't prove anything the first time you install, because Windows doesn't recognize this signature.
 
-The app doesn't send anything from your computer anywhere, and your files and settings stay on your PC. Since the source code isn't published, you can check this yourself: open Resource Monitor in Windows, go to the Network tab while Lawh is running, and you won't find `Lawh.exe` among the programs using the network.
+Your files and settings stay on your PC, and Lawh doesn't send anything about them anywhere. It makes one connection: once a day it asks GitHub for the latest version number so it can tell you about updates, and you can turn that off in Settings. GitHub sees your IP address, like any site you open. Since the source code isn't published, you can check this yourself: turn off "Tell me when a new version is out" in Settings and restart Lawh, open Resource Monitor in Windows, go to the Network tab, and you won't find `Lawh.exe` among the programs using the network.
 
 **Checking the file (optional):** if you got the installer from somewhere other than this page, like a USB stick or a group chat, and want to make sure it's the original, compare its checksum. Run this command in PowerShell in the folder that has the file. The result must match the value under the command. Upper and lower case don't matter, but if any letter or digit differs, don't run the file.
 
 ```powershell
-Get-FileHash .\Lawh-Setup-1.0.13.exe -Algorithm SHA256
+Get-FileHash .\Lawh-Setup-1.1.0.exe -Algorithm SHA256
 ```
 
-Checksum for 1.0.13:
+Checksum for 1.1.0:
 
 ```text
-e1b9a3db7173b7365852ef9911898164747e7d84bd9fb386c62c26ccb58fb979
+e8b7b1c1952fd233530f38d255168e3f19b4158ed49008653335f6e81e145677
 ```
 
 ## 🤖 How Lawh was built
