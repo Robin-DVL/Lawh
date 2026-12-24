@@ -4,11 +4,12 @@
 
 # التحديثات
 
-آخر إصدار هو **1.0.12**. كل الإصدارات من 1.0.10 وفوق موجودة للتنزيل من الجدول تحت أو من [صفحة Releases](https://github.com/Robin-DVL/Lawh/releases). الإصدارات قبل 1.0.10 ما عادت متوفرة، وسجل تغييراتها باقي تحت للمعلومية.
+آخر إصدار هو **1.0.13**. كل الإصدارات من 1.0.10 وفوق موجودة للتنزيل من الجدول تحت أو من [صفحة Releases](https://github.com/Robin-DVL/Lawh/releases). الإصدارات قبل 1.0.10 ما عادت متوفرة، وسجل تغييراتها باقي تحت للمعلومية.
 
 | الإصدار | التاريخ | الحجم | التنزيل |
 |---|---|---|---|
-| **1.0.12** | 2026-12-24 | 21.4 ميغا | [Lawh-Setup-1.0.12.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe.sha256) |
+| **1.0.13** | 2026-12-25 | 21.4 ميغا | [Lawh-Setup-1.0.13.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe.sha256) |
+| 1.0.12 | 2026-12-24 | 21.4 ميغا | [Lawh-Setup-1.0.12.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe.sha256) |
 | 1.0.11 | 2026-12-17 | 21.4 ميغا | [Lawh-Setup-1.0.11.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe.sha256) |
 | 1.0.10 | 2026-12-15 | 21.4 ميغا | [Lawh-Setup-1.0.10.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.10/Lawh-Setup-1.0.10.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.10/Lawh-Setup-1.0.10.exe.sha256) |
 
@@ -22,9 +23,15 @@
 
 تقدر بعد تشغّل ملف التثبيت مباشرة. ما تحتاج تحذف النسخة القديمة، وإعداداتك تبقى مثل ما هي.
 
-> **لو عندك 1.0.0 أو 1.0.1:** «تحديث من ملف» في هالإصدارين ما يكمّل التحديث. اقفل لوح وشغّل `Lawh-Setup-1.0.12.exe` بنفسك مرة وحدة.
+> **لو عندك 1.0.0 أو 1.0.1:** «تحديث من ملف» في هالإصدارين ما يكمّل التحديث. اقفل لوح وشغّل `Lawh-Setup-1.0.13.exe` بنفسك مرة وحدة.
 
 ---
+
+## الإصدار 1.0.13 · 2026-12-25
+
+**إصلاحات**
+
+- الملف اللي ينتسخ ببطء للمجلد (من فلاش مثلاً) كان يطلع «تعذر فتح الملف» ويبقى كذا وهو سليم. الحين لوح ينتظره لين يكتمل نسخه ويجهّزه لحاله، ولو فتحته قبل ما يكتمل يقول لك إنه للحين ينتسخ. يشمل PowerPoint وPDF.
 
 ## الإصدار 1.0.12 · 2026-12-24
 

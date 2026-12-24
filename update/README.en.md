@@ -2,11 +2,12 @@
 
 # Updates
 
-The latest version is **1.0.12**. Every version from 1.0.10 on is available to download from the table below or the [Releases page](https://github.com/Robin-DVL/Lawh/releases). Versions before 1.0.10 are no longer available, but their changelog is kept below for reference.
+The latest version is **1.0.13**. Every version from 1.0.10 on is available to download from the table below or the [Releases page](https://github.com/Robin-DVL/Lawh/releases). Versions before 1.0.10 are no longer available, but their changelog is kept below for reference.
 
 | Version | Date | Size | Download |
 |---|---|---|---|
-| **1.0.12** | 2026-12-24 | 21.4 MB | [Lawh-Setup-1.0.12.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe.sha256) |
+| **1.0.13** | 2026-12-25 | 21.4 MB | [Lawh-Setup-1.0.13.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe.sha256) |
+| 1.0.12 | 2026-12-24 | 21.4 MB | [Lawh-Setup-1.0.12.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe.sha256) |
 | 1.0.11 | 2026-12-17 | 21.4 MB | [Lawh-Setup-1.0.11.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe.sha256) |
 | 1.0.10 | 2026-12-15 | 21.4 MB | [Lawh-Setup-1.0.10.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.10/Lawh-Setup-1.0.10.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.10/Lawh-Setup-1.0.10.exe.sha256) |
 
@@ -20,9 +21,15 @@ The latest version is **1.0.12**. Every version from 1.0.10 on is available to d
 
 You can also run the installer directly. You don't need to remove the old version, and your settings stay as they are.
 
-> **If you have 1.0.0 or 1.0.1:** "Update from file" in those two versions doesn't finish the update. Close Lawh and run `Lawh-Setup-1.0.12.exe` yourself once.
+> **If you have 1.0.0 or 1.0.1:** "Update from file" in those two versions doesn't finish the update. Close Lawh and run `Lawh-Setup-1.0.13.exe` yourself once.
 
 ---
+
+## 1.0.13 · 2026-12-25
+
+**Fixes**
+
+- A file that copies slowly into the folder (from a USB stick, for example) used to show "Couldn't open the file" and stay that way even though it was fine. Now Lawh waits for the copy to finish and prepares the file by itself, and if you open it early, it tells you the file is still being copied. This covers PowerPoint and PDF files.
 
 ## 1.0.12 · 2026-12-24
 

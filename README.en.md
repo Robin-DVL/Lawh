@@ -5,9 +5,9 @@
 
 <p align="center">🇸🇦 <a href="README.md">العربية</a> • 🇺🇸 <b>English</b></p>
 
-### ⬇️ [Download Lawh 1.0.12](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe)
+### ⬇️ [Download Lawh 1.0.13](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe)
 
-Windows 10 and 11 (64-bit), 21.4 MB. [SHA-256 checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe.sha256), and [earlier versions and changelog](update/README.en.md).
+Windows 10 and 11 (64-bit), 21.4 MB. [SHA-256 checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe.sha256), and [earlier versions and changelog](update/README.en.md).
 
 > **⚠️ Important notice for 1.0.11 and every earlier version**
 >
@@ -54,7 +54,7 @@ Lawh converts PowerPoint files before presenting them, so it needs Microsoft Pow
 
 ## 📦 Installing
 
-**1. Download the file** from the link above. It's called `Lawh-Setup-1.0.12.exe`. If your browser says the file isn't commonly downloaded, choose Keep.
+**1. Download the file** from the link above. It's called `Lawh-Setup-1.0.13.exe`. If your browser says the file isn't commonly downloaded, choose Keep.
 
 **2. Run it.** The first time, Windows will probably show a "Windows protected your PC" warning. It shows up for any new program without a paid code-signing certificate, and Lawh doesn't have one yet. Click **More info**, then **Run anyway**.
 
@@ -121,13 +121,13 @@ The app doesn't send anything from your computer anywhere, and your files and se
 **Checking the file (optional):** if you got the installer from somewhere other than this page, like a USB stick or a group chat, and want to make sure it's the original, compare its checksum. Run this command in PowerShell in the folder that has the file. The result must match the value under the command. Upper and lower case don't matter, but if any letter or digit differs, don't run the file.
 
 ```powershell
-Get-FileHash .\Lawh-Setup-1.0.12.exe -Algorithm SHA256
+Get-FileHash .\Lawh-Setup-1.0.13.exe -Algorithm SHA256
 ```
 
-Checksum for 1.0.12:
+Checksum for 1.0.13:
 
 ```text
-d05c52a110b789b63cb17f3921891c70bc30653e20473a73cdc7a54144a1be6a
+e1b9a3db7173b7365852ef9911898164747e7d84bd9fb386c62c26ccb58fb979
 ```
 
 ## 🤖 How Lawh was built
