@@ -2,14 +2,15 @@
 
 # Updates
 
-The latest version is **1.0.11**. Every version from 1.0.10 on is available to download from the table below or the [Releases page](https://github.com/Robin-DVL/Lawh/releases). Versions before 1.0.10 are no longer available, but their changelog is kept below for reference.
+The latest version is **1.0.12**. Every version from 1.0.10 on is available to download from the table below or the [Releases page](https://github.com/Robin-DVL/Lawh/releases). Versions before 1.0.10 are no longer available, but their changelog is kept below for reference.
 
 | Version | Date | Size | Download |
 |---|---|---|---|
-| **1.0.11** | 2026-12-17 | 21.4 MB | [Lawh-Setup-1.0.11.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe.sha256) |
+| **1.0.12** | 2026-12-24 | 21.4 MB | [Lawh-Setup-1.0.12.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe.sha256) |
+| 1.0.11 | 2026-12-17 | 21.4 MB | [Lawh-Setup-1.0.11.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe.sha256) |
 | 1.0.10 | 2026-12-15 | 21.4 MB | [Lawh-Setup-1.0.10.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.10/Lawh-Setup-1.0.10.exe), [checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.10/Lawh-Setup-1.0.10.exe.sha256) |
 
-> **⚠️ Notice:** in 1.0.11 and every earlier version, Lawh may close a file you have open in PowerPoint and lose the changes you haven't saved. Until 1.0.12 is out, save and close your file in PowerPoint before opening its folder in Lawh.
+> **⚠️ Notice:** in 1.0.11 and every earlier version, Lawh may close a file you have open in PowerPoint and lose the changes you haven't saved. This is fixed in 1.0.12, so please update.
 
 ## How to update
 
@@ -19,9 +20,29 @@ The latest version is **1.0.11**. Every version from 1.0.10 on is available to d
 
 You can also run the installer directly. You don't need to remove the old version, and your settings stay as they are.
 
-> **If you have 1.0.0 or 1.0.1:** "Update from file" in those two versions doesn't finish the update. Close Lawh and run `Lawh-Setup-1.0.11.exe` yourself once.
+> **If you have 1.0.0 or 1.0.1:** "Update from file" in those two versions doesn't finish the update. Close Lawh and run `Lawh-Setup-1.0.12.exe` yourself once.
 
 ---
+
+## 1.0.12 · 2026-12-24
+
+**Important**
+
+- Lawh no longer closes a presentation you have open in PowerPoint. In earlier versions, if a file was open in PowerPoint with unsaved changes, Lawh could close it while preparing it, and the changes were lost.
+
+**Fixes**
+
+- The screen no longer turns off, and the PC doesn't go to sleep, while you present in full screen.
+- If you edit and save a PowerPoint file while it's open in Lawh, it updates by itself and stays on the same page.
+- Text filled into PDF form fields now shows.
+- Dropping a file on the start screen opens that file, not the first one in the folder.
+- Folders containing names with symbols like "10²" now open.
+- The fullscreen file list updates if the folder changes while it's open, so it no longer opens a different file from the one you clicked.
+- Preparing PowerPoint files no longer gets stuck if you refresh just as one finishes.
+- Lawh no longer downloads PDFs from OneDrive just to count their pages.
+- If the folder drops out for a moment (USB or network), the presentation stays open and carries on when it's back.
+- Search treats "3" and "٣" as the same, and also "مسؤول" and "مسوول".
+- Ctrl+F no longer exits fullscreen, and error messages follow the language if you change it.
 
 ## 1.0.11 · 2026-12-17
 
