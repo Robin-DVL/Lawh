@@ -4,11 +4,12 @@
 
 # التحديثات
 
-آخر إصدار هو **1.1.0**. كل الإصدارات من 1.0.10 وفوق موجودة للتنزيل من الجدول تحت أو من [صفحة Releases](https://github.com/Robin-DVL/Lawh/releases). الإصدارات قبل 1.0.10 ما عادت متوفرة، وسجل تغييراتها باقي تحت للمعلومية.
+آخر إصدار هو **1.2.0**. كل الإصدارات من 1.0.10 وفوق موجودة للتنزيل من الجدول تحت أو من [صفحة Releases](https://github.com/Robin-DVL/Lawh/releases). الإصدارات قبل 1.0.10 ما عادت متوفرة، وسجل تغييراتها باقي تحت للمعلومية.
 
 | الإصدار | التاريخ | الحجم | التنزيل |
 |---|---|---|---|
-| **1.1.0** | 2026-12-25 | 21.3 ميغا | [Lawh-Setup-1.1.0.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.1.0/Lawh-Setup-1.1.0.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.1.0/Lawh-Setup-1.1.0.exe.sha256) |
+| **1.2.0** | 2026-12-25 | 21.2 ميغا | [Lawh-Setup-1.2.0.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.2.0/Lawh-Setup-1.2.0.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.2.0/Lawh-Setup-1.2.0.exe.sha256) |
+| 1.1.0 | 2026-12-25 | 21.3 ميغا | [Lawh-Setup-1.1.0.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.1.0/Lawh-Setup-1.1.0.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.1.0/Lawh-Setup-1.1.0.exe.sha256) |
 | 1.0.13 | 2026-12-25 | 21.4 ميغا | [Lawh-Setup-1.0.13.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.13/Lawh-Setup-1.0.13.exe.sha256) |
 | 1.0.12 | 2026-12-24 | 21.4 ميغا | [Lawh-Setup-1.0.12.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.12/Lawh-Setup-1.0.12.exe.sha256) |
 | 1.0.11 | 2026-12-17 | 21.4 ميغا | [Lawh-Setup-1.0.11.exe](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe)، و[البصمة](https://github.com/Robin-DVL/Lawh/releases/download/v1.0.11/Lawh-Setup-1.0.11.exe.sha256) |
@@ -24,9 +25,24 @@
 
 تقدر بعد تشغّل ملف التثبيت مباشرة. ما تحتاج تحذف النسخة القديمة، وإعداداتك تبقى مثل ما هي.
 
-> **لو عندك 1.0.0 أو 1.0.1:** «تحديث من ملف» في هالإصدارين ما يكمّل التحديث. اقفل لوح وشغّل `Lawh-Setup-1.1.0.exe` بنفسك مرة وحدة.
+> **لو عندك 1.0.0 أو 1.0.1:** «تحديث من ملف» في هالإصدارين ما يكمّل التحديث. اقفل لوح وشغّل `Lawh-Setup-1.2.0.exe` بنفسك مرة وحدة.
 
 ---
+
+## الإصدار 1.2.0 · 2026-12-25
+
+**شكل جديد**
+
+- لوح صار له هوية جديدة: شعار وأيقونة وألوان جديدة، في المظهر الداكن والفاتح.
+- الخطوط صارت تجي مع لوح، فيطلع بنفس الشكل على كل جهاز.
+- القوائم صارت ملتصقة بأطراف النافذة، فالشريحة تاخذ مساحة أكبر.
+- شريط التقدم صار مستطيل لكل شريحة، والحالية صفراء. الملف اللي أكثر من 12 شريحة يبقى له الشريط المتصل.
+
+**إصلاحات**
+
+- أسماء الملفات اللي فيها عربي وإنجليزي مع بعض، مثل «مشروع Smart City»، صارت تطلع بترتيبها الصحيح في القائمة.
+- قائمة الملفات ما عاد ينقص طرفها لما تصغّر النافذة.
+- بعد العرض بـ F6، لوح يرجع دايمًا على آخر شريحة وصلت لها.
 
 ## الإصدار 1.1.0 · 2026-12-25
 

@@ -1,13 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="images/lawh-banner-light.png">
-  <img src="images/lawh-banner-dark.png" width="100%" alt="Lawh: a PDF and PowerPoint viewer for presenting to students and audiences">
-</picture>
+<img src="images/lawh-banner-en.png" width="100%" alt="Lawh: every deck in one place">
 
 <p align="center">🇸🇦 <a href="README.md">العربية</a> • 🇺🇸 <b>English</b></p>
 
-### ⬇️ [Download Lawh 1.1.0](https://github.com/Robin-DVL/Lawh/releases/download/v1.1.0/Lawh-Setup-1.1.0.exe)
+### ⬇️ [Download Lawh 1.2.0](https://github.com/Robin-DVL/Lawh/releases/download/v1.2.0/Lawh-Setup-1.2.0.exe)
 
-Windows 10 and 11 (64-bit), 21.3 MB. [SHA-256 checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.1.0/Lawh-Setup-1.1.0.exe.sha256), and [earlier versions and changelog](update/README.en.md).
+Windows 10 and 11 (64-bit), 21.2 MB. [SHA-256 checksum](https://github.com/Robin-DVL/Lawh/releases/download/v1.2.0/Lawh-Setup-1.2.0.exe.sha256), and [earlier versions and changelog](update/README.en.md).
 
 > **⚠️ Important notice for 1.0.11 and every earlier version**
 >
@@ -31,8 +28,8 @@ The interface comes in Arabic and English, with a dark or light theme.
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="images/start-dark-ar.png" alt="The start screen for picking a folder, in Arabic"><br><sub>Start screen (Arabic)</sub></td>
-<td width="50%" align="center"><img src="images/settings-dark-ar.png" width="80%" alt="The settings window, in Arabic"><br><sub>Settings (Arabic)</sub></td>
+<td width="50%" align="center"><img src="images/start-dark-en.png" alt="The start screen for picking a folder"><br><sub>Start screen</sub></td>
+<td width="50%" align="center"><img src="images/settings-dark-en.png" width="80%" alt="The settings window"><br><sub>Settings</sub></td>
 </tr>
 <tr>
 <td colspan="2" align="center"><img src="images/app-dark-ar.png" alt="Lawh in Arabic with the dark theme"><br><sub>Dark theme in Arabic</sub></td>
@@ -54,7 +51,7 @@ Lawh converts PowerPoint files before presenting them, so it needs Microsoft Pow
 
 ## 📦 Installing
 
-**1. Download the file** from the link above. It's called `Lawh-Setup-1.1.0.exe`. If your browser says the file isn't commonly downloaded, choose Keep.
+**1. Download the file** from the link above. It's called `Lawh-Setup-1.2.0.exe`. If your browser says the file isn't commonly downloaded, choose Keep.
 
 **2. Run it.** The first time, Windows will probably show a "Windows protected your PC" warning. It shows up for any new program without a paid code-signing certificate, and Lawh doesn't have one yet. Click **More info**, then **Run anyway**.
 
@@ -123,13 +120,13 @@ Your files and settings stay on your PC, and Lawh doesn't send anything about th
 **Checking the file (optional):** if you got the installer from somewhere other than this page, like a USB stick or a group chat, and want to make sure it's the original, compare its checksum. Run this command in PowerShell in the folder that has the file. The result must match the value under the command. Upper and lower case don't matter, but if any letter or digit differs, don't run the file.
 
 ```powershell
-Get-FileHash .\Lawh-Setup-1.1.0.exe -Algorithm SHA256
+Get-FileHash .\Lawh-Setup-1.2.0.exe -Algorithm SHA256
 ```
 
-Checksum for 1.1.0:
+Checksum for 1.2.0:
 
 ```text
-e8b7b1c1952fd233530f38d255168e3f19b4158ed49008653335f6e81e145677
+55ba479f0658f74d5dee544fe657143b0a8e4da7571fb3acfb6fc026fc7511c3
 ```
 
 ## 🤖 How Lawh was built

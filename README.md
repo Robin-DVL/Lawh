@@ -1,15 +1,12 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="images/lawh-banner-light.png">
-  <img src="images/lawh-banner-dark.png" width="100%" alt="لوح: عارض ملفات PDF وPowerPoint للعرض أمام الطلاب والجمهور">
-</picture>
+<img src="images/lawh-banner-ar.png" width="100%" alt="لوح: كل العروض في مكان واحد">
 
 <p align="center">🇸🇦 <b>العربية</b> • 🇺🇸 <a href="README.en.md">English</a></p>
 
 <div dir="rtl">
 
-### ⬇️ [تنزيل لوح 1.1.0](https://github.com/Robin-DVL/Lawh/releases/download/v1.1.0/Lawh-Setup-1.1.0.exe)
+### ⬇️ [تنزيل لوح 1.2.0](https://github.com/Robin-DVL/Lawh/releases/download/v1.2.0/Lawh-Setup-1.2.0.exe)
 
-ويندوز 10 و11 (64 بت)، 21.3 ميغا. [بصمة الملف SHA-256](https://github.com/Robin-DVL/Lawh/releases/download/v1.1.0/Lawh-Setup-1.1.0.exe.sha256)، و[الإصدارات السابقة وسجل التغييرات](update).
+ويندوز 10 و11 (64 بت)، 21.2 ميغا. [بصمة الملف SHA-256](https://github.com/Robin-DVL/Lawh/releases/download/v1.2.0/Lawh-Setup-1.2.0.exe.sha256)، و[الإصدارات السابقة وسجل التغييرات](update).
 
 > **⚠️ تنويه مهم لمستخدمي 1.0.11 وكل الإصدارات اللي قبله**
 >
@@ -56,7 +53,7 @@
 
 ## 📦 التثبيت
 
-**1. نزّل الملف** من الرابط فوق. اسمه `Lawh-Setup-1.1.0.exe`. لو المتصفح قال إن الملف ما يتنزّل كثير، اختر الاحتفاظ به (Keep).
+**1. نزّل الملف** من الرابط فوق. اسمه `Lawh-Setup-1.2.0.exe`. لو المتصفح قال إن الملف ما يتنزّل كثير، اختر الاحتفاظ به (Keep).
 
 **2. شغّله.** أول مرة غالباً يطلع لك تحذير ويندوز «Windows protected your PC». هذا التحذير يطلع لأي برنامج جديد ما عليه شهادة توقيع مدفوعة، ولوح ما عليه شهادة للحين. اضغط **More info**، وبعدها **Run anyway**.
 
@@ -125,13 +122,13 @@
 **التأكد من الملف (اختياري):** لو وصلك ملف التثبيت من مكان غير هذي الصفحة، مثل فلاشة أو قروب، وتبي تتأكد إنه نفس الملف الأصلي، قارن بصمته. شغّل هذا الأمر في PowerShell داخل المجلد اللي فيه الملف، والرقم اللي يطلع لازم يطابق الرقم المكتوب تحت الأمر. الحروف الكبيرة والصغيرة ما تفرق، بس لو اختلف أي حرف أو رقم، لا تشغّل الملف.
 
 ```powershell
-Get-FileHash .\Lawh-Setup-1.1.0.exe -Algorithm SHA256
+Get-FileHash .\Lawh-Setup-1.2.0.exe -Algorithm SHA256
 ```
 
-بصمة ملف 1.1.0:
+بصمة ملف 1.2.0:
 
 ```text
-e8b7b1c1952fd233530f38d255168e3f19b4158ed49008653335f6e81e145677
+55ba479f0658f74d5dee544fe657143b0a8e4da7571fb3acfb6fc026fc7511c3
 ```
 
 ## 🤖 كيف انبنى لوح
