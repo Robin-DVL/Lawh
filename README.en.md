@@ -1,4 +1,4 @@
-<img src="images/lawh-banner-en.png" width="100%" alt="Lawh: every deck in one place">
+<img src="images/lawh-banner-en.webp" width="100%" alt="Lawh: every deck in one place">
 
 <p align="center">🇸🇦 <a href="README.md">العربية</a> • 🇺🇸 <b>English</b></p>
 
@@ -45,6 +45,7 @@ Lawh converts PowerPoint files before presenting them, so it needs Microsoft Pow
 ## 📌 Before you download
 
 - **PowerPoint slides are shown inside Lawh as still pages**, without animations or video. Files that have animations are marked, and <kbd>F6</kbd> plays them in PowerPoint itself, then brings you back to Lawh when they end. This needs PowerPoint installed; LibreOffice isn't enough for it.
+- **With a projector or second screen:** full screen (<kbd>F5</kbd>) and PowerPoint playback (<kbd>F6</kbd>) both open on the screen the Lawh window is on. If your screens are extended, move the Lawh window to the projector before you present, by dragging it or with <kbd>Win</kbd> + <kbd>Shift</kbd> + the left or right arrow key. If the projector duplicates your laptop screen, there's nothing to do.
 - **University and school computers** often block any program the IT department hasn't approved, and Lawh may be blocked there. Try it on the classroom computer before the day you present, use your own laptop, or ask IT to allow it. Keep a PDF copy of your slides with you as a backup.
 - **Lawh sorts files by name and doesn't know your presentation schedule.** Drag the files in the list into the order you want before you start, and Lawh remembers it for each folder.
 - **Password-protected files** don't open in Lawh.
